@@ -4,6 +4,10 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/favicon.ico",
+      "destination": "/farvex-logo-kit/app-icon/farvex-icon-48.png"
+    },
+    {
       "source": "/((?!api/|assets/|farvex-logo-kit/|\\.well-known/|robots\\.txt|sitemap\\.xml).*)",
       "destination": "/index.html"
     }
@@ -76,6 +80,19 @@
           "value": "no-store, no-cache, must-revalidate"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "farvexai.vercel.app"
+        }
+      ],
+      "destination": "https://www.farvexai.com/:path*",
+      "permanent": true
     }
   ]
 }

@@ -260,14 +260,14 @@ async function runTests() {
   assert(sanitizedXss === '&lt;img src=x onerror=alert(1)&gt;' && !sanitizedXss.includes('<img'), 'Pillar 3: XSS vector escaped properly to inert HTML entities');
 
   // Pillar 4: CORS — Lock the API to Your Own Domain
-  const ALLOWED_PROD_ORIGINS = ['https://farvex.ai', 'https://www.farvex.ai'];
+  const ALLOWED_PROD_ORIGINS = ['https://farvexai.com', 'https://www.farvexai.com'];
   function validateCorsOrigin(origin) {
-    if (!origin) return 'https://farvex.ai';
+    if (!origin) return 'https://www.farvexai.com';
     if (ALLOWED_PROD_ORIGINS.includes(origin)) return origin;
     return false;
   }
-  assert(validateCorsOrigin('https://farvex.ai') === 'https://farvex.ai', 'Pillar 4: Production origin https://farvex.ai is allowed');
-  assert(validateCorsOrigin('https://www.farvex.ai') === 'https://www.farvex.ai', 'Pillar 4: Production subdomain https://www.farvex.ai is allowed');
+  assert(validateCorsOrigin('https://farvexai.com') === 'https://farvexai.com', 'Pillar 4: Production origin https://farvexai.com is allowed');
+  assert(validateCorsOrigin('https://www.farvexai.com') === 'https://www.farvexai.com', 'Pillar 4: Production subdomain https://www.farvexai.com is allowed');
   assert(validateCorsOrigin('https://malicious-site.com') === false, 'Pillar 4: Untrusted third-party origin is blocked');
   assert(validateCorsOrigin('*') === false, 'Pillar 4: Wildcard (*) origin is strictly forbidden in production CORS policy');
 
