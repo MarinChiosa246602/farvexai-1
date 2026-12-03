@@ -58,8 +58,8 @@ function sanitizeWebhookContent(str) {
 
 // Allowed CORS Origins
 const ALLOWED_ORIGINS = [
-  'https://farvex.ai',
-  'https://www.farvex.ai',
+  'https://farvexai.com',
+  'https://www.farvexai.com',
   'http://localhost:3000',
   'http://localhost:5000',
   'http://localhost:8080',
@@ -79,9 +79,9 @@ module.exports = async function handler(req, res) {
   if (origin && (ALLOWED_ORIGINS.includes(origin) || isVercelPreview)) {
     res.setHeader('Access-Control-Allow-Origin', origin);
   } else if (!origin) {
-    res.setHeader('Access-Control-Allow-Origin', 'https://farvex.ai');
+    res.setHeader('Access-Control-Allow-Origin', 'https://www.farvexai.com');
   } else {
-    res.setHeader('Access-Control-Allow-Origin', 'https://farvex.ai');
+    res.setHeader('Access-Control-Allow-Origin', 'https://www.farvexai.com');
   }
   
   res.setHeader('Access-Control-Allow-Credentials', 'true');
