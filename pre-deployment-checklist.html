@@ -7,22 +7,24 @@
 <meta name="description" content="The five security checks we run before a release goes live: authorization, reset-token expiry, input validation, CORS and rate limiting — each with a sandbox.">
 <meta name="keywords" content="pre-deployment checklist, IDOR, password reset token, SQL injection, XSS, CORS, rate limiting, production readiness">
 <meta name="author" content="Farvex AI">
-<link rel="canonical" href="https://farvex.ai/pre-deployment-checklist.html">
+<link rel="canonical" href="https://www.farvexai.com/pre-deployment-checklist.html">
 
 <!-- Open Graph / Social Sharing -->
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://farvex.ai/pre-deployment-checklist.html">
+<meta property="og:url" content="https://www.farvexai.com/pre-deployment-checklist.html">
 <meta property="og:title" content="Pre-deployment checklist — Farvex AI">
 <meta property="og:description" content="Five security checks we run before a release goes live, each with a sandbox that shows the failure next to the fix.">
-<meta property="og:image" content="https://farvex.ai/farvex-logo-kit/social/farvex-og-1200x630.png">
+<meta property="og:image" content="https://www.farvexai.com/farvex-logo-kit/social/farvex-og-1200x630.png">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pre-deployment checklist — Farvex AI">
 <meta name="twitter:description" content="Authorization, reset tokens, input validation, CORS and rate limiting — verified before every release.">
-<meta name="twitter:image" content="https://farvex.ai/farvex-logo-kit/social/farvex-og-1200x630.png">
+<meta name="twitter:image" content="https://www.farvexai.com/farvex-logo-kit/social/farvex-og-1200x630.png">
 
 <link rel="icon" type="image/svg+xml" href="assets/farvex-mark.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="farvex-logo-kit/app-icon/farvex-icon-48.png">
+<link rel="apple-touch-icon" href="farvex-logo-kit/app-icon/farvex-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -542,8 +544,8 @@
           <div class="fx-field fx-mt-6">
             <label class="fx-label" for="simCorsOrigin" data-i18n="p4.labOrigin">Origin header on the request</label>
             <select id="simCorsOrigin" class="fx-select">
-              <option value="https://farvex.ai" data-i18n="p4.opt1">https://farvex.ai — production</option>
-              <option value="https://www.farvex.ai" data-i18n="p4.opt2">https://www.farvex.ai — production subdomain</option>
+              <option value="https://farvexai.com" data-i18n="p4.opt1">https://farvexai.com — production</option>
+              <option value="https://www.farvexai.com" data-i18n="p4.opt2">https://www.farvexai.com — production subdomain</option>
               <option value="http://localhost:3000" data-i18n="p4.opt3">http://localhost:3000 — a development machine</option>
               <option value="https://phishing-clone.example" data-i18n="p4.opt4">https://phishing-clone.example — unknown third party</option>
               <option value="*" data-i18n="p4.opt5">* — a wildcard left over from development</option>
@@ -873,8 +875,8 @@ window.FARVEX_I18N = {
     "p4.labOrigin": "Origin header on the request",
     "p4.labRun": "Check the preflight",
     "p4.labBar": "Preflight result",
-    "p4.opt1": "https://farvex.ai — production",
-    "p4.opt2": "https://www.farvex.ai — production subdomain",
+    "p4.opt1": "https://farvexai.com — production",
+    "p4.opt2": "https://www.farvexai.com — production subdomain",
     "p4.opt3": "http://localhost:3000 — a development machine",
     "p4.opt4": "https://phishing-clone.example — unknown third party",
     "p4.opt5": "* — a wildcard left over from development",
@@ -1100,8 +1102,8 @@ window.FARVEX_I18N = {
     "p4.labOrigin": "Origin-header op het verzoek",
     "p4.labRun": "Controleer de preflight",
     "p4.labBar": "Resultaat van de preflight",
-    "p4.opt1": "https://farvex.ai — productie",
-    "p4.opt2": "https://www.farvex.ai — subdomein van productie",
+    "p4.opt1": "https://farvexai.com — productie",
+    "p4.opt2": "https://www.farvexai.com — subdomein van productie",
     "p4.opt3": "http://localhost:3000 — een ontwikkelmachine",
     "p4.opt4": "https://phishing-clone.example — onbekende derde partij",
     "p4.opt5": "* — een wildcard uit de ontwikkelfase",
@@ -1509,7 +1511,7 @@ window.FARVEX_I18N = {
   }
 
   /* ---------- 4. CORS -------------------------------------------------------- */
-  var ALLOWED_ORIGINS = ['https://farvex.ai', 'https://www.farvex.ai'];
+  var ALLOWED_ORIGINS = ['https://farvexai.com', 'https://www.farvexai.com'];
 
   function runCorsSandbox() {
     var origin = $('simCorsOrigin').value;
@@ -1598,7 +1600,7 @@ window.FARVEX_I18N = {
     rows.forEach(function (row, index) {
       out += (index + 1) + '. [' + (row.verified ? 'x' : ' ') + '] ' + row.name + '\n';
     });
-    out += '\nSource: https://farvex.ai/pre-deployment-checklist.html\n';
+    out += '\nSource: https://www.farvexai.com/pre-deployment-checklist.html\n';
     return out;
   }
 

@@ -3,4 +3,4 @@ Allow: /
 Disallow: /dashboard.html
 Disallow: /api/
 
-Sitemap: https://farvex.ai/sitemap.xml
+Sitemap: https://www.farvexai.com/sitemap.xml

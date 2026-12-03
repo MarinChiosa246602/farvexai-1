@@ -7,22 +7,24 @@
 <meta name="description" content="The five layers a document passes through at Farvex: ingestion, reading the page, business rules, writing back to your systems, and monitoring — with latencies and failure behaviour for each.">
 <meta name="keywords" content="AI architecture, document pipeline, OCR latency, ERP integration, two-phase commit, OpenTelemetry, EU hosting">
 <meta name="author" content="Farvex AI">
-<link rel="canonical" href="https://farvex.ai/architecture.html">
+<link rel="canonical" href="https://www.farvexai.com/architecture.html">
 
 <!-- Open Graph / Social Sharing -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://farvex.ai/architecture.html">
+<meta property="og:url" content="https://www.farvexai.com/architecture.html">
 <meta property="og:title" content="Architecture — from a file landing to a booked transaction">
 <meta property="og:description" content="Five layers, their latencies, and exactly what happens at each one when something breaks.">
-<meta property="og:image" content="https://farvex.ai/farvex-logo-kit/social/farvex-og-1200x630.png">
+<meta property="og:image" content="https://www.farvexai.com/farvex-logo-kit/social/farvex-og-1200x630.png">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Architecture — from a file landing to a booked transaction">
 <meta name="twitter:description" content="Five layers, their latencies, and what happens at each one on a bad day.">
-<meta name="twitter:image" content="https://farvex.ai/farvex-logo-kit/social/farvex-og-1200x630.png">
+<meta name="twitter:image" content="https://www.farvexai.com/farvex-logo-kit/social/farvex-og-1200x630.png">
 
 <link rel="icon" type="image/svg+xml" href="assets/farvex-mark.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="farvex-logo-kit/app-icon/farvex-icon-48.png">
+<link rel="apple-touch-icon" href="farvex-logo-kit/app-icon/farvex-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -312,7 +314,7 @@
               </div>
               <pre class="fx-code__body">// EDGE INGESTION ROUTER
 POST /api/v4/stream/ingest
-Host: edge.farvex.ai
+Host: edge.farvexai.com
 Authorization: Bearer fvx_live_994a...
 Payload-Type: application/pdf
 Event-Queue: KAFKA_BURST_BUFFER_01
